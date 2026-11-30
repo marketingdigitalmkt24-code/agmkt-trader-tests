@@ -10,7 +10,7 @@ class PublicHarnessTests(unittest.TestCase):
     def test_scope_documentation_exists(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("public, non-production test workspace", readme)
-        self.assertIn("private repository remains the sole source of truth", readme)
+        self.assertIn("The private repository remains the sole source of truth", readme)
 
     def test_security_policy_exists(self):
         policy = (ROOT / "SECURITY.md").read_text(encoding="utf-8")
