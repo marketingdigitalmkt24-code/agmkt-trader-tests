@@ -3,6 +3,14 @@
 This repository is a **public, non-production test workspace** for the private
 [agmkt-trader](https://github.com/marketingdigitalmkt24-code/agmkt-trader) project.
 
+## GitHub Actions execution
+
+This repository is public and its workflow uses standard GitHub-hosted runners
+(`ubuntu-latest`). Standard GitHub-hosted runner usage for public repositories
+is free. This is why isolated tests run here rather than consuming the private
+repository's included Actions minutes. This does not apply to paid larger runners
+or external services.
+
 ## Scope
 
 Only publish:
