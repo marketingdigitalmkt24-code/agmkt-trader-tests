@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class PublicHarnessTests(unittest.TestCase):
     def test_scope_documentation_exists(self):
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())
         self.assertIn("public, non-production test workspace", readme)
         self.assertIn("The private repository remains the sole source of truth", readme)
 
